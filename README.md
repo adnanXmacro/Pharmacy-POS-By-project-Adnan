@@ -20,9 +20,9 @@ If you've paid for this version — you've been scammed. V1 is completely free.
 
 ## 📊 Usage Stats
 
-- ✅ Over **500+ active pharmacy users**
+- ✅ Over **120+ active pharmacy users**
 - ⏱️ Average **160+ hours** of weekly runtime
-- 💰 Daily sales record averaging **$7,000+**
+- 💰 Daily sales record averaging **$700+**
 - 📁 Verified stats available on our **user forum**
 
 ---
@@ -32,14 +32,7 @@ If you've paid for this version — you've been scammed. V1 is completely free.
 Version 2 of Pharmacy POS is a **paid release** available at **8BiT LTD**, a wing of **Project Adnan**.  
 Visit our official website for access, updates, and support.
 
----
 
-## 🧾 Trust & Transparency
-
-- ⭐ Highly rated on **TrustPilot**
-- 🗣️ Verified reviews on **G2**, **Capterra**, and our **official user forum**
-
----
 
 ## ❤️ A Note from Project Adnan
 
